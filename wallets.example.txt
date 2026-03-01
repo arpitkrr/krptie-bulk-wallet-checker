@@ -1,0 +1,26 @@
+# wallets.txt — one entry per line
+# Supported formats:
+
+# 12/15/18/21/24-word BIP39 mnemonic
+abandon ability able about above absent absorb abstract absurd abuse access accident
+
+# EVM private key (64 hex chars, with or without 0x)
+0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890ab
+
+# EVM address
+0x742d35Cc6634C0532925a3b8D4C9a3Dc2F3e9876
+
+# Solana address
+9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM
+
+# Bitcoin address (native segwit bc1...)
+bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq
+
+# Tron address
+TN3W4H6rK2ce4vX9YnFQHwKENnHjoxb3m5
+
+# Words can be split across multiple lines — script auto-joins them:
+word1 word2 word3
+word4 word5 word6
+word7 word8 word9
+word10 word11 word12
